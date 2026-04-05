@@ -5,7 +5,7 @@ Tom Granot's Homebrew tap.
 ## Install
 
 ```bash
-brew tap TomGranot/tap
+brew tap TomGranot/app-guardian
 ```
 
 ## Formulae
@@ -15,7 +15,7 @@ brew tap TomGranot/tap
 > 👻 macOS menu-bar app that auto-closes idle apps using Apple Intelligence
 
 ```bash
-brew install TomGranot/tap/app-guardian
+brew install TomGranot/app-guardian/app-guardian
 brew services start app-guardian
 ```
 
